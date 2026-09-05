@@ -19,7 +19,7 @@ export const PERSONAL_INFO = {
   location: 'West Delhi, New Delhi, India',
   linkedinUrl: 'https://linkedin.com/in/ashutoshkrn',
   linkedinHandle: 'linkedin.com/in/ashutoshkrn',
-  cvDownloadPath: '/assets/Ashutosh_Kumar_CV.pdf',
+  cvDownloadPath: './assets/Ashutosh_Kumar_CV.pdf',
   objective:
     'Driven CA candidate with a robust foundation in Statutory Audit, CARO 2020, Accounting Standards, and the Companies Act 2013. Seeking a dynamic articleship opportunity to support Statutory Audit, Assurance, and Risk Advisory engagements. Combines technical proficiency in SAP, Tally Prime, and MS Excel with strong analytical acumen and professional skepticism to deliver high-quality audit outcomes.',
   statusBadge: 'CA Intermediate Cleared • May 2026',
