@@ -18,7 +18,7 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white dark:bg-[#0B101D] border-t border-slate-200 dark:border-slate-800 relative">
+    <section id="contact" className="py-20 bg-white dark:bg-[#0B101D] border-t border-slate-200 dark:border-slate-800 relative w-full max-w-full overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Column: Heading and Context */}
@@ -76,27 +76,27 @@ export const Contact: React.FC = () => {
           </div>
 
           {/* Right Column: Contact Channels Cards */}
-          <div className="lg:col-span-6 space-y-4">
+          <div className="lg:col-span-6 space-y-4 min-w-0">
             {/* Email Card */}
-            <div className="p-5 rounded-sm bg-slate-50 dark:bg-[#131B2E] border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div className="flex items-center gap-3.5">
+            <div className="p-4 sm:p-5 rounded-sm bg-slate-50 dark:bg-[#131B2E] border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 min-w-0">
+              <div className="flex items-center gap-3.5 min-w-0">
                 <div className="w-10 h-10 rounded-xs bg-white dark:bg-slate-800 flex items-center justify-center border border-slate-200 dark:border-slate-700 shrink-0">
                   <Mail className="w-5 h-5 text-blue-600 dark:text-blue-400" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <span className="text-[10px] font-mono text-slate-600 dark:text-slate-300 uppercase block font-semibold">
                     Email Correspondence
                   </span>
                   <a
                     href={`mailto:${PERSONAL_INFO.email}`}
-                    className="font-mono text-sm font-bold text-slate-900 dark:text-slate-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                    className="font-mono text-xs sm:text-sm font-bold text-slate-900 dark:text-slate-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors break-all"
                   >
                     {PERSONAL_INFO.email}
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 shrink-0">
                 <button
                   type="button"
                   onClick={() => copyToClipboard(PERSONAL_INFO.email, 'email')}

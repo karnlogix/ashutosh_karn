@@ -52,7 +52,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FBFBFA] dark:bg-[#0B101D] text-[#131B2E] dark:text-[#EDF2F7] transition-colors duration-200">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden bg-[#FBFBFA] dark:bg-[#0B101D] text-[#131B2E] dark:text-[#EDF2F7] transition-colors duration-200">
       {/* Sticky Navigation */}
       <Navbar
         darkMode={darkMode}
@@ -61,7 +61,7 @@ export default function App() {
       />
 
       {/* Main Page Landmark */}
-      <main id="main-content">
+      <main id="main-content" className="w-full max-w-full overflow-x-hidden">
         {/* Hero Section */}
         <Hero onOpenRecruiter={() => setRecruiterModalOpen(true)} />
 
@@ -108,16 +108,16 @@ export default function App() {
       {/* Floating Recruiter Snapshot Access Pill */}
       <aside
         aria-label="Recruiter Quick Access"
-        className="fixed bottom-5 right-5 z-40"
+        className="fixed bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 z-40 max-w-[calc(100vw-28px)]"
       >
         <button
           type="button"
           onClick={() => setRecruiterModalOpen(true)}
           id="floating-recruiter-btn"
-          className="flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-[#0B1426] dark:bg-slate-100 text-white dark:text-[#0B1426] shadow-xl hover:shadow-2xl hover:scale-105 border border-slate-700/60 dark:border-slate-300 font-sans text-xs font-bold transition-all cursor-pointer"
+          className="flex items-center gap-2 px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-full bg-[#0B1426] dark:bg-slate-100 text-white dark:text-[#0B1426] shadow-xl hover:shadow-2xl hover:scale-105 border border-slate-700/60 dark:border-slate-300 font-sans text-xs font-bold transition-all cursor-pointer whitespace-nowrap"
           title="Open Recruiter 5-second Snapshot"
         >
-          <Briefcase className="w-4 h-4 text-amber-400 dark:text-amber-600" />
+          <Briefcase className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400 dark:text-amber-600 shrink-0" />
           <span>Recruiter Snapshot</span>
         </button>
       </aside>

@@ -219,7 +219,7 @@ export const AuditDashboard: React.FC<AuditDashboardProps> = ({ darkMode }) => {
             </div>
 
             {/* Filter buttons */}
-            <div className="flex items-center gap-1.5 bg-white dark:bg-[#111827] p-1 rounded-xs border border-slate-200 dark:border-slate-800 text-xs">
+            <div className="flex flex-wrap items-center gap-1.5 bg-white dark:bg-[#111827] p-1 rounded-xs border border-slate-200 dark:border-slate-800 text-xs">
               <span className="text-[11px] font-mono text-slate-600 dark:text-slate-300 px-2 flex items-center gap-1">
                 <Filter className="w-3 h-3" /> Filter:
               </span>
@@ -477,7 +477,7 @@ export const AuditDashboard: React.FC<AuditDashboardProps> = ({ darkMode }) => {
 
             <div className="flex flex-wrap items-center gap-2">
               {/* Metric Selectors */}
-              <div className="flex items-center gap-1 bg-white dark:bg-[#111827] p-1 rounded-xs border border-slate-200 dark:border-slate-800 text-xs">
+              <div className="flex flex-wrap items-center gap-1 bg-white dark:bg-[#111827] p-1 rounded-xs border border-slate-200 dark:border-slate-800 text-xs max-w-full">
                 {(['revenue', 'expenses', 'profit', 'assets', 'liabilities'] as const).map((metric) => (
                   <button
                     key={metric}
@@ -516,7 +516,7 @@ export const AuditDashboard: React.FC<AuditDashboardProps> = ({ darkMode }) => {
           </div>
 
           {/* Chart Display Container */}
-          <div className="p-5 rounded-sm bg-white dark:bg-[#131C30] border border-slate-200 dark:border-slate-800 shadow-sm">
+          <div className="p-4 sm:p-5 rounded-sm bg-white dark:bg-[#131C30] border border-slate-200 dark:border-slate-800 shadow-sm max-w-full overflow-hidden">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-2 border-b border-slate-100 dark:border-slate-800/80">
               <div>
                 <span className="text-xs font-mono text-slate-600 dark:text-slate-300 uppercase font-semibold">
@@ -531,7 +531,7 @@ export const AuditDashboard: React.FC<AuditDashboardProps> = ({ darkMode }) => {
               </span>
             </div>
 
-            <div className="w-full h-64 sm:h-72">
+            <div className="w-full max-w-full min-w-0 h-64 sm:h-72 overflow-hidden">
               <ResponsiveContainer width="100%" height="100%">
                 {chartType === 'bar' ? (
                   <BarChart data={ILLUSTRATIVE_FINANCIAL_DATA} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>

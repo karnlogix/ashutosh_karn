@@ -8,6 +8,12 @@
   --font-mono: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
 /* Custom subtle scrollbar */
 ::-webkit-scrollbar {
   width: 7px;

@@ -92,19 +92,19 @@ export const AuditVisual: React.FC = () => {
 
       {/* Header bar: Terminal style */}
       <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800 relative z-10">
-        <div className="flex items-center gap-2">
-          <div className="flex gap-1.5">
+        <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+          <div className="flex gap-1.5 shrink-0">
             <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80 inline-block" />
             <span className="w-2.5 h-2.5 rounded-full bg-amber-500/80 inline-block" />
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80 inline-block" />
           </div>
-          <span className="text-xs font-mono font-semibold tracking-wider text-slate-300 flex items-center gap-1.5 ml-2">
-            <Database className="w-3.5 h-3.5 text-blue-400" />
-            AUDIT_INTELLIGENCE // WORKING_PAPER_VIEW
+          <span className="text-[11px] sm:text-xs font-mono font-semibold tracking-wider text-slate-300 flex items-center gap-1.5 ml-1 sm:ml-2 truncate">
+            <Database className="w-3.5 h-3.5 text-blue-400 shrink-0" />
+            AUDIT_INTELLIGENCE // WORKING_PAPER
           </span>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
           <span className="text-[10px] font-mono px-2 py-0.5 rounded-xs bg-blue-950/80 text-blue-300 border border-blue-800/80">
             SA 500 COMPLIANT
           </span>
@@ -115,23 +115,23 @@ export const AuditVisual: React.FC = () => {
       </div>
 
       {/* Materiality Banner */}
-      <div className="my-3 py-2 px-3 rounded-xs bg-[#131D33] border border-slate-800 text-xs flex flex-wrap items-center justify-between gap-2 relative z-10">
-        <div className="flex items-center gap-2 text-slate-300">
+      <div className="my-3 py-2 px-3 rounded-xs bg-[#131D33] border border-slate-800 text-xs flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-2 relative z-10">
+        <div className="flex items-center gap-2 text-slate-300 flex-wrap">
           <span className="text-[10px] uppercase font-mono tracking-wider text-slate-400 font-semibold">
             Overall Materiality (OM):
           </span>
           <span className="font-mono font-bold text-amber-400">₹ 68.25 L</span>
           <span className="text-slate-500 text-[11px]">(0.75% of Turnover)</span>
         </div>
-        <div className="flex items-center gap-2 text-[11px] text-slate-400 font-mono">
+        <div className="flex items-center gap-2 text-[11px] text-slate-400 font-mono flex-wrap">
           <span>Performance Mat: <strong className="text-slate-200">₹ 51.18 L</strong></span>
-          <span className="text-slate-600">•</span>
+          <span className="text-slate-600 hidden sm:inline">•</span>
           <span>Trivial Threshold: <strong className="text-slate-200">₹ 3.41 L</strong></span>
         </div>
       </div>
 
       {/* Statement Switcher */}
-      <div className="flex items-center gap-1 mb-3 text-xs relative z-10">
+      <div className="flex flex-wrap items-center gap-1 mb-3 text-xs relative z-10">
         <span className="text-[11px] text-slate-400 font-mono mr-2">Scope:</span>
         {(['all', 'Balance Sheet', 'P&L'] as const).map((tab) => (
           <button
@@ -162,14 +162,14 @@ export const AuditVisual: React.FC = () => {
                   : 'bg-[#111A2E]/70 border-slate-800/80 hover:bg-[#152037] hover:border-slate-700'
               }`}
             >
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-2">
                 <div className="flex items-center gap-2 min-w-0">
-                  <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-xs bg-slate-800 text-slate-300">
+                  <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-xs bg-slate-800 text-slate-300 shrink-0">
                     {item.code}
                   </span>
                   <p className="text-xs font-semibold text-slate-100 truncate">{item.item}</p>
                 </div>
-                <div className="flex items-center gap-3 shrink-0">
+                <div className="flex items-center gap-2 sm:gap-3 shrink-0 flex-wrap sm:flex-nowrap">
                   <span className="text-xs font-mono font-bold text-slate-200">{item.figure}</span>
                   <span
                     className={`text-[10px] font-mono px-1.5 py-0.5 rounded-xs font-bold ${

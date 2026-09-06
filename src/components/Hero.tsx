@@ -32,15 +32,15 @@ export const Hero: React.FC<HeroProps> = ({ onOpenRecruiter }) => {
   };
 
   return (
-    <section id="hero" className="pt-28 sm:pt-32 pb-16 sm:pb-20 relative overflow-hidden">
+    <section id="hero" className="pt-28 sm:pt-32 pb-16 sm:pb-20 relative overflow-hidden w-full max-w-full">
       {/* Background Decorative Accents */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-blue-100/30 dark:from-blue-950/20 via-transparent to-transparent pointer-events-none -z-10" />
+      <div className="absolute top-0 left-0 right-0 h-96 bg-gradient-to-b from-blue-100/30 dark:from-blue-950/20 via-transparent to-transparent pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Hero Content */}
           <motion.div
-            className="lg:col-span-6 space-y-6"
+            className="lg:col-span-6 space-y-6 min-w-0"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
@@ -80,7 +80,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenRecruiter }) => {
             {/* Key Micro Accreditations */}
             <motion.div
               variants={itemVariants}
-              className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-1 pb-1 border-y border-slate-200 dark:border-slate-800 text-xs font-mono"
+              className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3 pt-1 pb-1 border-y border-slate-200 dark:border-slate-800 text-xs font-mono"
             >
               <div>
                 <span className="text-slate-600 dark:text-slate-300 text-[11px] block">CA Intermediate</span>
@@ -92,7 +92,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenRecruiter }) => {
                 <span className="text-slate-600 dark:text-slate-300 text-[11px] block">Exemptions</span>
                 <span className="font-bold text-slate-900 dark:text-slate-100">Adv Acc &amp; Costing</span>
               </div>
-              <div className="col-span-2 sm:col-span-1">
+              <div className="xs:col-span-2 sm:col-span-1">
                 <span className="text-slate-600 dark:text-slate-300 text-[11px] block">Graduation</span>
                 <span className="font-bold text-slate-900 dark:text-slate-100">B.Com, Delhi Univ</span>
               </div>
@@ -148,7 +148,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenRecruiter }) => {
 
           {/* Right Column: Dynamic Audit Visual */}
           <motion.div
-            className="lg:col-span-6"
+            className="lg:col-span-6 w-full min-w-0"
             initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
