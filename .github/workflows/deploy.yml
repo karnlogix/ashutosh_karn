@@ -47,7 +47,7 @@ jobs:
 
       - name: Build site with Vite
         env:
-          BASE_PATH: ${{ steps.pages.outputs.base_path || './' }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path || '/' }}
         run: npm run build
 
       - name: Upload GitHub Pages artifact
