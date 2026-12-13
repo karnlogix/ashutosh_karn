@@ -40,6 +40,11 @@ const SERVICE_OPTIONS = [
   'Business Compliance',
   'Audit Support',
   'Financial Reporting',
+  'Tally Prime Solutions',
+  'Zoho Books Solutions',
+  'Odoo ERP Solutions',
+  'Accounting Automation & Integration',
+  'Software Selection Consultation',
   'Other',
 ];
 

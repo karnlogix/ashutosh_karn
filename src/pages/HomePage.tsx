@@ -10,6 +10,9 @@ import { HowItWorksSection } from '../components/home/HowItWorksSection';
 import { PricingPreviewSection } from '../components/home/PricingPreviewSection';
 import { FaqSection } from '../components/home/FaqSection';
 import { FinalCtaSection } from '../components/home/FinalCtaSection';
+import { ErpSpotlightSection } from '../components/erp/ErpSpotlightSection';
+import { SoftwareComparisonSection } from '../components/erp/SoftwareComparisonSection';
+import { SoftwareSelectionSection } from '../components/erp/SoftwareSelectionSection';
 import { SITE_CONFIG } from '../config/siteConfig';
 import { HOMEPAGE_FAQS } from '../data/homeData';
 import { RESOURCE_ARTICLES } from '../data/articlesData';
@@ -51,14 +54,17 @@ export function HomePage() {
   return (
     <>
       <SeoHead
-        title="Ashutosh Karn | Accounting, GST, Taxation & Compliance Services in India"
-        description="Reliable accounting, online bookkeeping, GST return assistance, ITR preparation, TDS compliance, and monthly MIS reporting for Indian individuals, startups & SMEs."
+        title="Ashutosh Karn | Accounting, Taxation, Compliance & ERP Solutions in India"
+        description="Accounting, taxation, compliance & business automation under one roof: bookkeeping, GST, ITR, TDS, MIS, Tally Prime, Zoho Books, and Odoo ERP solutions in India."
         path="/"
         jsonLd={jsonLd}
       />
 
       <HeroSection />
       <ServicesOverviewSection />
+      <ErpSpotlightSection />
+      <SoftwareComparisonSection />
+      <SoftwareSelectionSection />
       <WhyChooseUsSection />
       <WhoWeServeSection />
       <HowItWorksSection />

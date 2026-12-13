@@ -56,6 +56,31 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://ashutoshkarn.in/solutions/accounting-software-erp</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ashutoshkarn.in/solutions/tally-prime</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ashutoshkarn.in/solutions/zoho-books</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ashutoshkarn.in/solutions/odoo-erp</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ashutoshkarn.in/solutions/automation-integrations</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ashutoshkarn.in/pricing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

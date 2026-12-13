@@ -16,9 +16,12 @@ export const SITE_CONFIG = {
   domain: 'https://ashutoshkarn.in',
   tagline: 'Your Finance & Compliance Partner.',
   alternativeHeadline: 'Focus on Growing Your Business. Leave the Numbers to Us.',
-  positioning: 'Accounting | Taxation | GST | Business Compliance | Financial Reporting',
+  unifiedPositioning:
+    'Accounting, Taxation, Compliance & Business Automation — All Under One Roof.',
+  positioning:
+    'Accounting | Taxation | GST | Business Compliance | Accounting Software & ERP Solutions',
   description:
-    'Accounting, bookkeeping, GST compliance, income tax return preparation assistance, TDS compliance, business compliance support, and financial reporting services for Indian individuals, freelancers, startups, and SMEs.',
+    'Accounting, bookkeeping, GST compliance, income tax return preparation assistance, TDS compliance, financial reporting, and Tally Prime, Zoho Books, and Odoo ERP solutions for Indian individuals, startups, and SMEs.',
   contact: {
     email: 'ashutoshkarn@outlook.com',
     whatsappNumber: WHATSAPP_NUMBER,

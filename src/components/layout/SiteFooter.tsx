@@ -25,21 +25,23 @@ export function SiteFooter() {
             >
               {SITE_CONFIG.brandName}
             </Link>
-            <p className="text-xs font-medium text-slate-400">
-              {SITE_CONFIG.tagline}
+            <p className="text-xs font-semibold text-blue-300">
+              Accounting, Taxation, Compliance &amp; Business Automation &mdash; All Under One
+              Roof.
             </p>
             <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
               Dedicated accounting, bookkeeping, GST compliance, income tax return assistance,
-              TDS support, and financial reporting services for Indian individuals, freelancers,
-              startups, and SMEs.
+              TDS support, financial reporting, and Tally Prime, Zoho Books &amp; Odoo ERP
+              solutions for Indian businesses.
             </p>
             <p className="text-xs leading-relaxed text-slate-400 pt-1">
-              Independent accounting &amp; compliance assistance. Statutory audits, tax audits u/s
-              44AB, and reserved attest functions are not independently offered.
+              Independent accounting &amp; technology consultancy. Not a Chartered Accountant or
+              official partner/reseller of Tally, Zoho, or Odoo. Reserved statutory audits are not
+              independently offered.
             </p>
           </div>
 
-          {/* Column 2: Quick Links */}
+          {/* Column 2: Quick Links & Software */}
           <div className="lg:col-span-2">
             <h3 className="text-sm font-semibold text-white mb-4">Quick Links</h3>
             <ul className="space-y-2.5 text-sm">
@@ -56,6 +58,14 @@ export function SiteFooter() {
               <li>
                 <Link to="/services" className="hover:text-white transition-colors">
                   Services
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/solutions/accounting-software-erp"
+                  className="hover:text-white transition-colors"
+                >
+                  Software &amp; ERP
                 </Link>
               </li>
               <li>
@@ -76,11 +86,11 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 3: Services */}
+          {/* Column 3: Services & ERP Solutions */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold text-white mb-4">Services</h3>
-            <ul className="space-y-2.5 text-sm">
-              {SERVICES.map((service) => (
+            <h3 className="text-sm font-semibold text-white mb-4">Services &amp; ERP</h3>
+            <ul className="space-y-2 text-sm">
+              {SERVICES.slice(0, 6).map((service) => (
                 <li key={service.slug}>
                   <Link
                     to={`/services/${service.slug}`}
@@ -90,6 +100,35 @@ export function SiteFooter() {
                   </Link>
                 </li>
               ))}
+              <li className="pt-1 border-t border-slate-800">
+                <Link
+                  to="/solutions/tally-prime"
+                  className="hover:text-white transition-colors"
+                >
+                  Tally Prime Solutions
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/solutions/zoho-books"
+                  className="hover:text-white transition-colors"
+                >
+                  Zoho Books Solutions
+                </Link>
+              </li>
+              <li>
+                <Link to="/solutions/odoo-erp" className="hover:text-white transition-colors">
+                  Odoo ERP Solutions
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/solutions/automation-integrations"
+                  className="hover:text-white transition-colors"
+                >
+                  Automation &amp; Integrations
+                </Link>
+              </li>
             </ul>
           </div>
 

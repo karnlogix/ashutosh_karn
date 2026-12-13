@@ -33,6 +33,25 @@ const TermsPage = lazy(() =>
 const DisclaimerPage = lazy(() =>
   import('./pages/DisclaimerPage').then((m) => ({ default: m.DisclaimerPage })),
 );
+const AccountingSoftwareErpPage = lazy(() =>
+  import('./pages/AccountingSoftwareErpPage').then((m) => ({
+    default: m.AccountingSoftwareErpPage,
+  })),
+);
+const TallyPrimePage = lazy(() =>
+  import('./pages/TallyPrimePage').then((m) => ({ default: m.TallyPrimePage })),
+);
+const ZohoBooksPage = lazy(() =>
+  import('./pages/ZohoBooksPage').then((m) => ({ default: m.ZohoBooksPage })),
+);
+const OdooErpPage = lazy(() =>
+  import('./pages/OdooErpPage').then((m) => ({ default: m.OdooErpPage })),
+);
+const AutomationIntegrationsPage = lazy(() =>
+  import('./pages/AutomationIntegrationsPage').then((m) => ({
+    default: m.AutomationIntegrationsPage,
+  })),
+);
 const NotFoundPage = lazy(() =>
   import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })),
 );
@@ -58,6 +77,17 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/services/:slug" element={<ServiceDetailPage />} />
+            <Route
+              path="/solutions/accounting-software-erp"
+              element={<AccountingSoftwareErpPage />}
+            />
+            <Route path="/solutions/tally-prime" element={<TallyPrimePage />} />
+            <Route path="/solutions/zoho-books" element={<ZohoBooksPage />} />
+            <Route path="/solutions/odoo-erp" element={<OdooErpPage />} />
+            <Route
+              path="/solutions/automation-integrations"
+              element={<AutomationIntegrationsPage />}
+            />
             <Route path="/pricing" element={<PricingPage />} />
             <Route path="/resources" element={<ResourcesPage />} />
             <Route path="/resources/:slug" element={<ArticleDetailPage />} />

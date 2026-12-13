@@ -94,6 +94,22 @@ export function DisclaimerPage() {
                 refund approvals, or regulatory assessment results.
               </p>
             </section>
+
+            <section className="space-y-2.5">
+              <h2 className="font-display text-lg font-bold text-[#101C35]">
+                5. Third-Party Accounting Software &amp; ERP Trademarks
+              </h2>
+              <p>
+                Tally Prime is a registered trademark of Tally Solutions Pvt. Ltd., Zoho Books is
+                a trademark of Zoho Corporation Pvt. Ltd., and Odoo is a trademark of Odoo S.A.{' '}
+                {SITE_CONFIG.ownerFullName} operates as an independent accounting, configuration,
+                and automation service provider and does not claim to be an authorised reseller,
+                certified implementation partner, or official partner of Tally, Zoho, or Odoo.
+                Software subscriptions and licences are procured directly by clients from official
+                vendors or authorised channels, and technical features depend on vendor editions,
+                versions, and supported modules.
+              </p>
+            </section>
           </div>
         </div>
       </section>

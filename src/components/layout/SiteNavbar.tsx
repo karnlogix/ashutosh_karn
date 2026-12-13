@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
+  { label: 'Software & ERP', to: '/solutions/accounting-software-erp' },
   { label: 'Pricing', to: '/pricing' },
   { label: 'Resources', to: '/resources' },
   { label: 'Contact', to: '/contact' },
@@ -43,7 +44,7 @@ export function SiteNavbar() {
         {/* Zone 2: Clean single-line desktop navigation */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600"
+          className="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600"
         >
           {NAV_ITEMS.map((item) => (
             <NavLink

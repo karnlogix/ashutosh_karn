@@ -4,6 +4,7 @@ import { ArrowRight, Check } from 'lucide-react';
 import { SeoHead } from '../components/seo/SeoHead';
 import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { ServiceIcon } from '../components/common/ServiceIcon';
+import { ErpSpotlightSection } from '../components/erp/ErpSpotlightSection';
 import { FinalCtaSection } from '../components/home/FinalCtaSection';
 import { SERVICES, ServiceItem } from '../data/servicesData';
 
@@ -147,6 +148,7 @@ export function ServicesPage() {
         </div>
       </section>
 
+      <ErpSpotlightSection />
       <FinalCtaSection />
     </>
   );
